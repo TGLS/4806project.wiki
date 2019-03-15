@@ -3,9 +3,9 @@ Right. So LearningObjectives belong to Courses and Categories. Courses may belon
 So we could have for example:
 
 Software Engineering 1996-1997
--> Third Year
-->-> Programming Languages 1996-1997
-->->-> Understands the purpose of Super Classes
+* Third Year
+** Programming Languages 1996-1997
+*** Understands the purpose of Super Classes
 Software Engineering 2016-2017
 -> Third Year
 ->-> Programming Languages 2016-2017
