@@ -2,21 +2,21 @@ Right. So LearningObjectives belong to Courses and Categories. Courses may belon
 
 So we could have for example:
 
-Software Engineering 1996-1997
-* Third Year
-  * Programming Languages 1996-1997
-    * Understands the purpose of Super Classes
-Software Engineering 2016-2017
--> Third Year
-->-> Programming Languages 2016-2017
-->->-> Understands the purpose of higher order functions
-Software Engineering 2017-2018
--> Second Year
-->-> Programming Languages 2016-2017
-->->-> Understands the purpose of higher order functions
+* Software Engineering 1996-1997
+  * Third Year
+    * Programming Languages A
+      * Understands the purpose of Super Classes
+* Software Engineering 2016-2017
+  * Third Year
+    * Programming Languages B
+      * Understands the purpose of higher order functions
+* Software Engineering 2017-2018
+  * Second Year
+    * Programming Languages B
+      * Understands the purpose of higher order functions
 
 All these relations should be many-to-many, because:
--> Courses can share the same learning objectives (as one course may be an omnibus version of another, or may be a reduced version of another, or because we added a new objective in this year, or whatever), while having more than one objective of their own.
--> Categories can obviously have more than one learning objective, and learning objectives may straddle boundaries of categories.
--> Academic years have more than one course, and courses may belong to different academic years.
--> Programs and Courses may be unchanged between calendar years (thus remaining the same over years), and universities offer more than one program/course per calendar year.
+* Courses can share the same learning objectives (as one course may be an omnibus version of another, or may be a reduced version of another, or because we added a new objective in this year, or whatever), while having more than one objective of their own.
+* Categories can obviously have more than one learning objective, and learning objectives may straddle boundaries of categories.
+* Academic years have more than one course, and courses may belong to different academic years.
+*  Programs and Courses may be unchanged between calendar years (thus remaining the same over years), and universities offer more than one program/course per calendar year.
