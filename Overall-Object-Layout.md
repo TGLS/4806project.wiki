@@ -4,7 +4,7 @@ So we could have for example:
 
 Software Engineering 1996-1997
 * Third Year
-** Programming Languages 1996-1997
+* * Programming Languages 1996-1997
 *** Understands the purpose of Super Classes
 Software Engineering 2016-2017
 -> Third Year
