@@ -15,8 +15,10 @@ So we could have for example:
     * Programming Languages B
       * Understands the purpose of higher order functions
 
-All these relations should be many-to-many, because:
+All these relations should be many-to-many (except one), because:
 * Courses can share the same learning objectives (as one course may be an omnibus version of another, or may be a reduced version of another, or because we added a new objective in this year, or whatever), while having more than one objective of their own.
 * Categories can obviously have more than one learning objective, and learning objectives may straddle boundaries of categories.
 * Academic years have more than one course, and courses may belong to different academic years.
 *  Programs and Courses may be unchanged between calendar years (thus remaining the same over years), and universities offer more than one program/course per calendar year.
+
+The one not many-to-many relation is academic years to programs. While programs may have multiple academic years, there is no reason for there to reuse academic years between programs.
